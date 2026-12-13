@@ -4,7 +4,7 @@
 
 Hover Maze is a physical game of skill for two players that challenges concentration, dexterity and teamwork. Players guide a marble up a vertical maze by moving their hands above two distance sensors, without touching the controls or the moving beam. It can also be played alone. The game was developed as part of the Physical Computing module at OST.
 
-**Team:** Chiara Casasola, Emanuele Blasi, Jeannine Zürcher  
+**Team:** [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git) and [Jeannine Zürcher](https://github.com/jeannine-zuercher)
 **Course:** Physical Computing, OST – HS 2026
 
 Check the live demo [here](https://github.com/user-attachments/assets/683c74cb-4d15-4322-aa29-38f8fc70c574).
@@ -295,7 +295,7 @@ if state == "down" and switch_start.value() == 1:
 
 ## Credits & License
 
-Developed by Chiara Casasola, Emanuele Blasi and Jeannine Zürcher as part of the Physical Computing module at OST, HS 2026.
+Developed by [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git) and [Jeannine Zürcher](https://github.com/jeannine-zuercher) as part of the Physical Computing module at OST, HS 2026.
 
 The project uses the Arduino Nano ESP32, MicroPython, the Arduino Modulino libraries and the course-provided ESP-NOW utilities. See the corresponding projects for their own licenses.
 
@@ -305,4 +305,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## Feedback and Questions
 
-Interested in this project or want to build your own? Open an [issue](../../issues) or contact the team: Chiara Casasola, Emanuele Blasi and Jeannine Zürcher.
+Interested in this project or want to build your own? Open an [issue](../../issues) or contact the team: [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git) and [Jeannine Zürcher](https://github.com/jeannine-zuercher).
