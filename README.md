@@ -7,7 +7,7 @@ Hover Maze is a physical game of skill for two players that challenges concentra
 **Team:** Chiara Casasola, Emanuele Blasi, Jeannine Zürcher  
 **Course:** Physical Computing, OST – HS 2026
 
-<video src="https://github.com/user-attachments/assets/683c74cb-4d15-4322-aa29-38f8fc70c574" width="1280" height="720"></video>
+Check the live demo [here](https://github.com/user-attachments/assets/683c74cb-4d15-4322-aa29-38f8fc70c574).
 
 ---
 
