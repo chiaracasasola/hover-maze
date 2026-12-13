@@ -4,7 +4,7 @@
 
 Hover Maze is a physical game of skill for two players that challenges concentration, dexterity and teamwork. Players guide a marble up a vertical maze by moving their hands above two distance sensors, without touching the controls or the moving beam. It can also be played alone. The game was developed as part of the Physical Computing module at OST.
 
-![Hover Maze](docs/images/hover-maze.jpg)
+![Hover Maze](docs/media/trailer.mp4)
 
 <!-- TODO: Add a 30–90 second demo video showing the final game in use. -->
 
