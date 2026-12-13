@@ -2,12 +2,12 @@
 
 # Hover Maze
 
-Hover Maze is a physical game of skill for two players that challenges concentration, dexterity and teamwork. Players guide a marble up a vertical maze by moving their hands above two distance sensors, without touching the controls or the moving beam. It can also be played alone. The game was developed as part of the Physical Computing module at OST.
+Hover Maze is a physical game of skill for two players that challenges concentration, dexterity and teamwork. Players guide a marble up a vertical maze by moving their hands above two distance sensors, without touching the controls or the moving beam. It can also be played alone. Check the live demo [here](https://github.com/user-attachments/assets/683c74cb-4d15-4322-aa29-38f8fc70c574).
 
-**Team:** [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git), [Jeannine Zürcher](https://github.com/jeannine-zuercher)  
+The game was developed as part of the Physical Computing module at OST.
+
+**Team:** [Chiara Casasola](https://github.com/chiaracasasola), [Emanuele Blasi](https://github.com/BLEM-Git) and [Jeannine Zürcher](https://github.com/jeannine-zuercher)
 **Course:** Physical Computing, OST – HS 2026
-
-Check the live demo [here](https://github.com/user-attachments/assets/683c74cb-4d15-4322-aa29-38f8fc70c574).
 
 ---
 
